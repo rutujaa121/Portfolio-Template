@@ -1,0 +1,216 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.main{
+    height: 60px;
+    width: 100%;
+    background-color: white;
+    float: left;
+    display: flex;
+    /* position: fixed; */
+}
+
+.main h1{
+    height: 50px;
+    width: 25%;
+    font-size: 45px;
+    padding-left: 30px;
+    padding-top: 5px;
+    color: aqua;
+}
+.main span{
+    color: black;
+}
+
+.main .navbar{
+    height: 60px;
+    width: 75%;
+}
+.main .navbar ul{
+    list-style-type: none;
+    float: left;
+    font-size: 17px;
+    font-weight: bold;
+    margin-top: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.main .navbar ul a{
+    text-decoration: none;
+    color: black;
+    margin-left: 40px;
+}
+.main .navbar ul a:hover{
+    color: rgb(148, 149, 149);
+    text-decoration-line: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 6px;
+}
+.main button{
+    height: 35px;
+    width: 110px;
+    font-weight: bold;
+    font-size: 16px;
+    color: aqua;
+    background-color: white;
+    border: 2px solid aqua;
+    border-radius: 30px;
+    margin-left: 70px;
+    margin-top: 10px;
+}
+.main button:hover{
+    color: white;
+    background-color: aqua;
+}
+
+.page1{
+    height: 100vh;
+    width: 100%;
+    float: left;
+    display: flex;
+    background-color: aqua;
+}
+
+.page1 .div1{
+    height: 400px;
+    width: 40%;
+}
+.page1 .div1 img{
+    height: 300px;
+    width: 310px;
+    border-radius: 50%;
+    margin-left: 35%;
+    margin-top: 30%;
+    background: radial-gradient(rgb(244, 229, 244),rgb(236, 207, 236),rgb(222, 107, 222),rgb(190, 47, 190));
+}
+.page1 .div2{
+    height: 400px;
+    width: 40%;
+    margin-top: 15%;
+    margin-left: 5%;
+}
+
+.page1 .div2 h3{
+    color: rgb(98, 98, 98);
+    font-size: 30px;
+}
+.page1 .div2 h1{
+    color: rgb(59, 59, 59);
+    font-size: 50px;
+}
+
+.page1 .div2 h2{
+    color: rgb(57, 57, 57);
+    font-size: 38px;
+}
+
+.page1 .div2 .btn button{
+    font-size: 16px;
+    height: 35px;
+    width: 150px;
+    background-color: aqua;
+    border: 2px solid rgb(81, 81, 81);
+    color: rgb(218, 217, 217);
+    border-radius: 30px;
+    margin-top: 40px;
+}
+.page1 .div2 .btn button a{
+    text-decoration: none;
+    color: rgb(82, 82, 82);
+    font-weight: bold;
+}
+.page1 .div2 .btn button:hover{
+    color: white;
+    background-color: aquamarine;
+}
+
+.page1 .div2 .btn{
+    font-size: 25px;
+    font-style:normal;
+}
+
+
+
+/* Page 2 */
+
+
+
+.About{
+    height: 140px;
+    width: 100%;
+    float: left;
+    display: flex;
+}
+.About p{
+    font-size: 125px;
+    color: white;
+    font-family: arial;
+    margin-left: 35%;
+    text-shadow: 0px 0px 9px black;
+}
+
+.About_me{
+    color: aqua;
+    font-size: 50px;
+    position: relative;
+    right: 26%;
+    top: 40px;
+    font-weight: bold;
+}
+
+
+.page2{
+    height: 490px;
+    width: 100%;
+    float: left;
+    display: flex;
+}
+
+.page2 .image{
+    height: 300px;
+    width: 40%;
+}
+.page2 .image img{
+    height: 400px;
+    width: 450px;
+    margin-left: 80px;
+    margin-top: 30px;
+}
+
+.page2 .text{
+    height: 300px;
+    width: 50%;
+    margin-top: 55px;
+    margin-left: 40px;
+    margin-right: 110px;
+    
+}
+.page2 .text p{
+    color: rgb(107, 107, 107);
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+.page2 table{
+    height: 200px;
+    width: 90%;
+    margin-top: 20px;
+}
+
+.page2 table button{
+    height: 30px;
+    width: 110px;
+    margin-top: 10px;
+    margin-left: 10px;
+    font-weight: bold;
+    font-size: 15px;
+    color: aqua;
+    border: 2px solid aqua;
+    border-radius: 30px;
+    background-color: white;
+}
+.page2 table button:hover{
+    color: white;
+    background-color: aqua;
+}
