@@ -221,3 +221,10 @@
 
 
 
+.page3{
+    height: 600px;
+    width: 100%;
+    float: left;
+    display: flex;
+    background-color: aqua;
+}
