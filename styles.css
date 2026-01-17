@@ -221,10 +221,25 @@
 
 
 
-.page3{
-    height: 600px;
+.Skills{
+    height: 140px;
     width: 100%;
     float: left;
     display: flex;
-    background-color: aqua;
+}
+.Skills p{
+    font-size: 125px;
+    color: white;
+    font-family: arial;
+    margin-left: 35%;
+    text-shadow: 0px 0px 9px black;
+}
+
+.My_skills{
+    color: aqua;
+    font-size: 50px;
+    position: relative;
+    right: 26%;
+    top: 40px;
+    font-weight: bold;
 }
