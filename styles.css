@@ -243,3 +243,10 @@
     top: 40px;
     font-weight: bold;
 }
+
+.page3{
+    height: 490px;
+    width: 100%;
+    float: left;
+    display: flex;
+}
